@@ -1,0 +1,8 @@
+.alpackages/
+.snapshots/
+*.app
+.vscode/
+Test files/
+
+# Exported snapshots hold real setup data
+Snapshot *.json

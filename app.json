@@ -1,0 +1,25 @@
+{
+  "id": "76f56a09-a464-4215-9158-f62ff7717988",
+  "name": "RecordDiff",
+  "publisher": "Rupesh Bhandari",
+  "version": "1.0.0.0",
+  "brief": "Compare Business Central setup between dates, companies and environments",
+  "description": "Takes snapshots of setup tables and shows what was added, removed or changed between two snapshots.",
+  "privacyStatement": "",
+  "EULA": "",
+  "help": "",
+  "url": "",
+  "logo": "",
+  "dependencies": [],
+  "screenshots": [],
+  "platform": "1.0.0.0",
+  "application": "29.0.0.0",
+  "idRanges": [ { "from": 80900, "to": 80949 } ],
+  "resourceExposurePolicy": {
+    "allowDebugging": true,
+    "allowDownloadingSource": true,
+    "includeSourceInSymbolFile": true
+  },
+  "runtime": "18.0",
+  "features": [ "NoImplicitWith" ]
+}
