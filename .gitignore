@@ -1,6 +1,5 @@
 .alpackages/
 .snapshots/
-*.app
 .vscode/
 Test files/
 
